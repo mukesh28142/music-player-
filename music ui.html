@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Player – Side Volume Fixed</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Verdana, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+.player{
+  width:340px;
+  background:#111;
+  border-radius:18px;
+  padding:18px;
+  color:#fff;
+  box-shadow:0 20px 40px rgba(0,0,0,0.7);
+  position:relative;
+}
+
+.side-volume{
+  position:absolute;
+  right:-45px;
+  top:50%;
+  transform:translateY(-50%);
+  width:36px;
+  height:120px;
+  background:#1e1e1e;
+  border-radius:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  padding:8px 0;
+}
+
+.side-volume span{
+  font-size:14px;
+}
+
+.side-bar{
+  width:6px;
+  height:70px;
+  background:#2b2b2b;
+  border-radius:10px;
+  overflow:hidden;
+  position:relative;
+}
+
+.side-level{
+  width:100%;
+  height:55%;
+  background:linear-gradient(180deg,#00c6ff,#0072ff);
+  position:absolute;
+  bottom:0;
+}
+
+.top{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.top img{
+  width:90px;
+  height:90px;
+  border-radius:14px;
+  object-fit:cover;
+}
+
+.details h3{
+  font-size:16px;
+}
+
+.details p{
+  font-size:13px;
+  color:#aaa;
+  margin-top:4px;
+}
+
+.progress{
+  width:100%;
+  height:6px;
+  background:#2b2b2b;
+  border-radius:10px;
+  overflow:hidden;
+  margin:18px 0 6px;
+}
+
+.progress div{
+  width:55%;
+  height:100%;
+  background:linear-gradient(90deg,#00c6ff,#0072ff);
+}
+
+.time{
+  display:flex;
+  justify-content:space-between;
+  font-size:11px;
+  color:#aaa;
+}
+
+.controls{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:18px 0;
+}
+
+.controls button{
+  border:none;
+  background:#1e1e1e;
+  color:#fff;
+  width:46px;
+  height:46px;
+  border-radius:14px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.controls .play{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+  <div class="side-volume">
+    <span>🔊</span>
+    <div class="side-bar">
+      <div class="side-level"></div>
+    </div>
+  </div>
+
+  <div class="top">
+    <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=400&q=80">
+    <div class="details">
+      <h3>City Lights</h3>
+      <p>Electronic Vibes</p>
+    </div>
+  </div>
+
+  <div class="progress">
+    <div></div>
+  </div>
+
+  <div class="time">
+    <span>0:58</span>
+    <span>3:12</span>
+  </div>
+
+  <div class="controls">
+    <button>⏮</button>
+    <button class="play">▶</button>
+    <button>⏭</button>
+  </div>
+
+</div>
+
+</body>
+</html>
